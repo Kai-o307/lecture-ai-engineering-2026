@@ -10,7 +10,8 @@
       "tflint": "none",
       "terragrunt": "none"
     },
-    "ghcr.io/devcontainers/features/aws-cli:1": { "version": "latest" }
+    "ghcr.io/devcontainers/features/aws-cli:1": { "version": "latest" },
+    "ghcr.io/devcontainers/features/sshd:1": { "version": "latest" }
   },
   "containerEnv": {
     "PYDANTIC_AI_NO_BANNER": "1",
